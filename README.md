@@ -1,30 +1,31 @@
 # MCP Embedding Storage Server Boilerplate
 
-A starter template for building an MCP server that stores and retrieves information using vector embeddings. This boilerplate provides the foundation for creating your own embedding-based knowledge store that can integrate with Claude or other MCP-compatible AI assistants.
+A starter template for building an MCP server that stores and retrieves information using vector embeddings. This boilerplate provides a solid foundation for creating your own embedding-based knowledge store, which can integrate seamlessly with Claude or other MCP-compatible AI assistants.
 
 ## Purpose
 
 This boilerplate helps you quickly start building:
 
-- A personal knowledge base that remembers information for your AI assistant
-- A semantic search interface for your documents or knowledge
-- A vector store integration for AI assistants
+- A personal knowledge base that retains and recalls information for your AI assistant
+
+- A semantic search interface for your documents and content
+
+- A vector store integration layer for AI-driven applications
 
 ## Features
 
 - Store content with automatically generated embeddings
-- Search content using semantic similarity
-- Access content through both tools and resources
-- Use pre-defined prompts for common operations
+- Search stored content through semantic similarity
+- Access content via both tools and resources
+- Utilize built-in prompts for common operations
 
 ## How It Works
 
 This MCP server template connects to vector embedding APIs to:
-
-1. Process content and break it into sections
+1. Segment content into manageable sections
 2. Generate embeddings for each section
-3. Store both the content and embeddings in a database
-4. Enable semantic search using vector similarity
+3. Store both content and embeddings in a database
+4. Enable fast, semantic search using vector similarity
 
 When you search, the system finds the most relevant sections of stored content based on the semantic similarity of your query to the stored embeddings.
 
